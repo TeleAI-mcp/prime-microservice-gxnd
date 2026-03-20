@@ -1,2 +1,3 @@
-# prime-microservice-gxnd
-Automated issue comment bot repository
+# Prime Microservice Gxnd
+
+Automated issue comment bot repository.
